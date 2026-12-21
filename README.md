@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7aa2f7&height=200&section=header&text=Sachin%20Kumar&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7aa2f7&height=200&section=header&text=Sachin%20Upadhyay&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="header" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Frontend+Developer+from+India;Learning+Python+%26+FastAPI;300%2B+LeetCode+problems+solved" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Always+Learning%2C+Always+Building;Learning+Python+%26+FastAPI;300%2B+LeetCode+problems+solved" alt="typing intro" />
 </p>
 
 <p align="center">
