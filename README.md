@@ -1,37 +1,80 @@
-<h1 align="center">Hi 👋, I'm Sachin Kumar</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7aa2f7&height=200&section=header&text=Sachin%20Kumar&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="header" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sachin2414285&label=Profile%20views&color=0e75b6&style=flat" alt="sachin2414285" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sachin2414285" alt="sachin2414285" /></a> </p>
-
-- 🔭 I’m currently working on [THE MANGO WORLD](https://github.com/sachin2414285/THE-MANGO-WORLD)
-
-- 🌱 I’m currently learning **Python, FastAPI, SQL (MySQL), REST APIs, DSA**
-
-- 👯 I’m looking to collaborate on **MEDILENCE**
-
-- 🤝 I’m looking for help with [THE MANGO WORLD](https://github.com/sachin2414285/THE-MANGO-WORLD)
-
-- 👨‍💻 All of my projects are available at [https://github.com/sachin2414285](https://github.com/sachin2414285)
-
-- 💬 Ask me about **Java, DSA, HTML, CSS, JavaScript, Machine Learning**
-
-- 📫 How to reach me **sachinupadhyay2007@gmail.com**
-
-- ⚡ Fun fact **I have solved 300+ LeetCode problems, and I still check every semicolon twice!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sachin-upadhyay-1b9286344" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sachin-upadhyay-1b9286344" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sachin_upadhyay837" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sachin_upadhyay837" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Frontend+Developer+from+India;Learning+Python+%26+FastAPI;300%2B+LeetCode+problems+solved" alt="typing intro" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sachin2414285&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/sachin2414285?label=Followers&style=flat&color=0e75b6" alt="followers" />
+  <a href="https://linkedin.com/in/sachin-upadhyay-1b9286344"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/sachin_upadhyay837"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="mailto:sachinupadhyay2007@gmail.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sachin2414285&show_icons=true&locale=en&layout=compact" alt="sachin2414285" /></p>
+## 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sachin2414285&show_icons=true&locale=en" alt="sachin2414285" /></p>
+- 🔭 I’m currently working on [THE MANGO WORLD](https://github.com/sachin2414285/THE-MANGO-WORLD)
+- 🌱 I’m currently learning **Python, FastAPI, SQL (MySQL), REST APIs, DSA**
+- 👯 I’m looking to collaborate on **MEDILENCE**
+- 🤝 I’m looking for help with [THE MANGO WORLD](https://github.com/sachin2414285/THE-MANGO-WORLD)
+- 💬 Ask me about **Java, DSA, HTML, CSS, JavaScript, Machine Learning**
+- ⚡ Fun fact: **I have solved 300+ LeetCode problems, and I still check every semicolon twice!**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sachin2414285&" alt="sachin2414285" /></p>
+## 🛠️ Languages and Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,nodejs,express,flask,fastapi,mysql,postgres,mongodb,git,github,androidstudio,opencv,pytorch,tensorflow,sklearn&perline=11" alt="tech stack" />
+</p>
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/sachin2414285/THE-MANGO-WORLD"><img src="https://github-stats-extended.vercel.app/api/pin/?username=sachin2414285&repo=THE-MANGO-WORLD&theme=tokyonight" alt="THE MANGO WORLD" /></a>
+</p>
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sachin2414285&theme=tokyonight" alt="profile summary" />
+</p>
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=sachin2414285&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sachin2414285&layout=compact&theme=tokyonight" alt="top languages" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sachin2414285&theme=tokyonight" alt="repo and commit totals" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sachin2414285&theme=tokyonight&utcOffset=5.5" alt="commit times" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sachin2414285&theme=tokyonight" alt="streak" />
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sachin2414285&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="activity graph" />
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sachin2414285/sachin2414285/output/snake.svg" width="100%" alt="contribution snake" />
+</p>
+
+## 🧩 LeetCode
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/sachin_upadhyay837?theme=dark&ext=heatmap" alt="LeetCode stats" />
+</p>
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=sachin2414285&theme=tokyonight&column=4&margin-w=8&margin-h=8" alt="trophies" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:0e75b6&height=100&section=footer" width="100%" alt="footer" />
